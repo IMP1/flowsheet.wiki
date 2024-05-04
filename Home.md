@@ -1,5 +1,3 @@
-# Flowsheet
-
 Welcome to the Flowsheet wiki, where you can find information on your favourite mash-up of flow charts and spreadsheets.
 
 > [!NOTE]  
@@ -9,7 +7,7 @@ Welcome to the Flowsheet wiki, where you can find information on your favourite 
 
   - [[Installation]]
   - [[Basic Usage]]
-  - [[Flowsheet Link Formula Reference|Link-Formula]]
+  - [[Flowsheet Link Formula Reference|Links#Formulae]]
   - [[Flowsheet Scripting Reference|Scripting]]
-
+  - [[Sheet Overview|Sheet]]
 
