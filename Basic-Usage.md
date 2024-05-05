@@ -7,7 +7,7 @@ The *Edit* view is the one where you can add nodes and links, change their value
 <details>
   <summary>Screenshot</summary>
 
-  ![Flowsheet Edit-View screenshot](https://url/to/img.png)
+  ![Flowsheet Edit-View screenshot](https://github.com/IMP1/flowsheet/wiki/blob/main/images/empty_project.png)
 
 </details>
 
