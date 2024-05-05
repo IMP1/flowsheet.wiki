@@ -2,15 +2,62 @@
 
 ## Edit
 
+The *Edit* view is the one where you can add nodes and links, change their values and formulae, and configure the functionality of your flowsheet.
+
+<details>
+  <summary>Screenshot</summary>
+
+  ![Flowsheet Edit-View screenshot](https://url/to/img.png)
+
+</details>
+
 ### Adding Nodes
+
+To add a node, press on the button on the left of the screen (the one with a plus sign in a circle), and then click somewhere in the sheet to add the node there.
 
 ### Adding Links
 
+To add a link between two nodes, press-and-hold on the outgoing connector of a node (the white circle its right side), and drag to the incoming connector of another node.
+
+> [!IMPORTANT]  
+> Flowsheet doesn't allow loops of connections.
+
+### Selecting Items
+
+Click on a node or link to select it. Information about the selected node or link is shown in the top bar of the sheet.
+
 ### Editing Nodes
+
+In the top bar with a node selected, there are several options for editing the node. From left to right these are as follows.
+
+  - You can change its data type from the dropdown list. See [[Nodes#Types]] for more information on the different types.  
+  - You can change its initial value.  
+  - You can toggle whether it is editable by the user.  
+  - ~~You can reorder its incoming links.~~  
+  - ~~You can duplicate it.~~  
+  - You can delete it.
 
 ### Editing Links
 
+In the top bar with a link selected, there are several options for editing the link. From left to right these are as follows.
+
+  - You can change its formula. See [[Links#Formulae]] for more information on editing links' formulae.  
+  - ~~You can duplicate it.~~  
+  - You can delete it.  
+
+> [!NOTE]  
+> Changing the formulae of a link connecting to an editable node might not be obvious that its value is changing.
+
 ## Style
+
+The *Style* view is the one where you can change the appearance of your nodes, links, and the background of the sheet.
+
+<details>
+  <summary>Screenshot</summary>
+
+  ![Flowsheet Edit-View screenshot](https://url/to/img.png)
+
+</details>
 
 ### Styling the Sheet
 
@@ -18,5 +65,13 @@
 
 ### Styling Links
 
-
 ## Test
+
+The *Test* view is the one where you can use your flowsheet without any of the Edit or Style elements getting in the way.
+
+<details>
+  <summary>Screenshot</summary>
+
+  ![Flowsheet Edit-View screenshot](https://url/to/img.png)
+
+</details>
