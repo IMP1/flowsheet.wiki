@@ -72,6 +72,6 @@ The *Test* view is the one where you can use your flowsheet without any of the E
 <details>
   <summary>Screenshot</summary>
 
-  [[https://github.com/IMP1/flowsheet/wiki/images/stylsimple_project_test_view.png|Flowsheet Test-View screenshot]]
+  [[https://github.com/IMP1/flowsheet/wiki/images/simple_project_test_view.png|Flowsheet Test-View screenshot]]
 
 </details>
