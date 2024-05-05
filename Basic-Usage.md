@@ -4,12 +4,7 @@
 
 The *Edit* view is the one where you can add nodes and links, change their values and formulae, and configure the functionality of your flowsheet.
 
-<details>
-  <summary>Screenshot</summary>
-
-  [[https://github.com/IMP1/flowsheet/wiki/images/empty_project.png|Flowsheet Edit-View screenshot]]
-
-</details>
+[[https://github.com/IMP1/flowsheet/wiki/images/empty_project.png|Flowsheet Edit-View screenshot]]
 
 ### Adding Nodes
 
@@ -52,12 +47,9 @@ In the top bar with a link selected, there are several options for editing the l
 
 The *Style* view is the one where you can change the appearance of your nodes, links, and the background of the sheet.
 
-<details>
-  <summary>Screenshot</summary>
+[[https://github.com/IMP1/flowsheet/wiki/images/styling_view.png|Flowsheet Style-View screenshot]]
 
-  [[https://github.com/IMP1/flowsheet/wiki/images/styling_view.png|Flowsheet Style-View screenshot]]
-
-</details>
+The selected item's visual aspects can be edited.
 
 ### Styling the Sheet
 
@@ -65,13 +57,12 @@ The *Style* view is the one where you can change the appearance of your nodes, l
 
 ### Styling Links
 
+### Importing Resources
+
 ## Test
 
 The *Test* view is the one where you can use your flowsheet without any of the Edit or Style elements getting in the way.
 
-<details>
-  <summary>Screenshot</summary>
+[[https://github.com/IMP1/flowsheet/wiki/images/simple_project_test_view.png|Flowsheet Test-View screenshot]]
 
-  [[https://github.com/IMP1/flowsheet/wiki/images/simple_project_test_view.png|Flowsheet Test-View screenshot]]
 
-</details>

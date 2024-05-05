@@ -1,4 +1,4 @@
 # Formulae
 
-Flowsheet Links use lua for their formula language
+Flowsheet Links use lua for their formula language.
 
