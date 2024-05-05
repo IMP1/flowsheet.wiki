@@ -7,7 +7,7 @@ The *Edit* view is the one where you can add nodes and links, change their value
 <details>
   <summary>Screenshot</summary>
 
-  [[/images/empty_project.png|Flowsheet Edit-View screenshot]]
+  [[https://github.com/IMP1/flowsheet/wiki/images/empty_project.png|Flowsheet Edit-View screenshot]]
 
 </details>
 
@@ -33,8 +33,8 @@ In the top bar with a node selected, there are several options for editing the n
   - You can change its data type from the dropdown list. See [[Nodes#Types]] for more information on the different types.  
   - You can change its initial value.  
   - You can toggle whether it is editable by the user.  
-  - ~~You can reorder its incoming links.~~  
-  - ~~You can duplicate it.~~  
+  - ~~You can reorder its incoming links.~~ (Coming soon)
+  - ~~You can duplicate it.~~ (Coming soon)
   - You can delete it.
 
 ### Editing Links
@@ -42,7 +42,7 @@ In the top bar with a node selected, there are several options for editing the n
 In the top bar with a link selected, there are several options for editing the link. From left to right these are as follows.
 
   - You can change its formula. See [[Links#Formulae]] for more information on editing links' formulae.  
-  - ~~You can duplicate it.~~  
+  - ~~You can duplicate it.~~ (Coming soon)
   - You can delete it.  
 
 > [!NOTE]  
