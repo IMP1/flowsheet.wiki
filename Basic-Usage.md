@@ -55,7 +55,7 @@ The *Style* view is the one where you can change the appearance of your nodes, l
 <details>
   <summary>Screenshot</summary>
 
-  ![Flowsheet Edit-View screenshot](https://url/to/img.png)
+  [[https://github.com/IMP1/flowsheet/wiki/images/styling_view.png|Flowsheet Style-View screenshot]]
 
 </details>
 
@@ -72,6 +72,6 @@ The *Test* view is the one where you can use your flowsheet without any of the E
 <details>
   <summary>Screenshot</summary>
 
-  ![Flowsheet Edit-View screenshot](https://url/to/img.png)
+  [[https://github.com/IMP1/flowsheet/wiki/images/stylsimple_project_test_view.png|Flowsheet Test-View screenshot]]
 
 </details>
