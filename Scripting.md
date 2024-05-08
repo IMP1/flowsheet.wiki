@@ -27,15 +27,15 @@ It includes the following constants, functions and types.
 
 `add_link`
 
-`add_node`
+`add_node(position: Vector2) -> Node`
 
 `clear_sheet`
 
 `remove_link`
 
-`remove_node`
+`remove_node(node: Node)`
 
-`select`
+`select(item: Node | Link)`
 
 `set_node_type`
 
