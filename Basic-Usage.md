@@ -53,11 +53,28 @@ The selected item's visual aspects can be edited.
 
 ### Styling the Sheet
 
+The top button in the left-side menu selects the sheet itself for styling.
+Here you can select the background colour and/or the background image. See [[Styles#Images]] for more information on managing background images.
+
 ### Styling Nodes
+
+The second button down in the left-side menu selects the default node styles.
+Here you can set the different properties that will apply to all nodes, unless they individually override that property.
+See [[Styles#Node-Styles]] for information on the different node styles.
+
+Selecting a node while in the Style view will bring up that node's style properties, and allows you to override any style properties.
 
 ### Styling Links
 
+The third button down in the left-side menu selects the default link styles.
+Here you can set the different properties that will apply to all links, unless they individually override that property.
+See [[Styles#Link-Styles]] for information on the different link styles.
+
+Selecting a link while in the Style view will bring up that link's style properties, and allows you to override any style properties.
+
 ### Importing Resources
+
+The fourth button down in the left-side menu will open the folder that Flowsheet searches for any images and fonts in your file manager. You can organise these files however you want.
 
 ## Test
 

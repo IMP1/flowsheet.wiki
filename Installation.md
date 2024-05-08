@@ -18,4 +18,4 @@ The executable you've downloaded is flowsheet. Just run it and you're off!
 
 ## Mac
 
-...
+I don't own any Apple products, and so I probably won't be able to release Flowsheet on Mac.

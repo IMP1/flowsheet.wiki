@@ -29,3 +29,8 @@ For links, you can change the following attributes:
 # Style Overriding
 
 When overriding a node or link's stlye, the property must be toggled before its value will take any effect.
+
+# Images
+
+Background images, both of the sheet and of nodes, allow you to set an image. They also allow you to set a 'frame', choosing which parts of the image are the corners, and which parts are either scaled or tiled. See [the Wikipedia article on 9-slice scaling](https://en.wikipedia.org/wiki/9-slice_scaling) for more information.
+
