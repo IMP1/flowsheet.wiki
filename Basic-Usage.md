@@ -28,7 +28,7 @@ In the top bar with a node selected, there are several options for editing the n
   - You can change its data type from the dropdown list. See [[Nodes#Types]] for more information on the different types.  
   - You can change its initial value.  
   - You can toggle whether it is editable by the user.  
-  - ~~You can reorder its incoming links.~~ (Coming soon)
+  - You can reorder its incoming links.
   - ~~You can duplicate it.~~ (Coming soon)
   - You can delete it.
 
