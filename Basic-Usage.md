@@ -37,7 +37,6 @@ In the top bar with a node selected, there are several options for editing the n
 In the top bar with a link selected, there are several options for editing the link. From left to right these are as follows.
 
   - You can change its formula. See [[Links#Formulae]] for more information on editing links' formulae.  
-  - ~~You can duplicate it.~~ (Coming soon)
   - You can delete it.  
 
 > [!NOTE]  
