@@ -23,24 +23,80 @@ It includes the following constants, functions and types.
 
 
 
-## Functions
+## Sheet Functions
 
-`add_link`
+### clear_sheet
 
-`add_node(position: Vector2) -> Node`
+Arguments: None
 
-`clear_sheet`
+Return Type: None
 
-`remove_link`
+Clears the sheet of all nodes and links.
 
-`remove_node(node: Node)`
+### import_sheet
 
-`select(item: Node | Link)`
+Arguments: file_path (String)
 
-`set_node_type`
+Return Type: None
 
-`set_node_editable`
+Includes the flowsheet specified by the filepath into the current sheet.
 
-`set_node_initial_value`
+### resize_sheet_edge
 
-`set_link_formula`
+Arguments: edge (Number), offset (Number)
+
+Return Type: None
+
+Increases or reduces the size of the sheet from one particular edge. Edge values are 0 for top, 1 for left, 2 for right, 3 for bottom. Positive offset is increasing the size, negative is decreasing the size.
+
+### select
+
+Arguments: item (Node | Link)
+
+Return Type: None
+
+Selects the item in the canvas, showing its properties and highlighting it.
+
+### get_all_nodes
+
+Arguments: None
+
+Return Type: Array[Node]
+
+### get_all_links
+
+Arguments: None
+
+Return Type: Array[Link]
+
+## Node Functions
+
+### add_node
+### remove_node
+### duplicate_node
+### set_node_type
+### set_node_editable
+### set_node_initial_value
+### set_node_style
+### get_node
+### move_node_to
+### move_node_by
+
+## Link Functions
+
+### add_link
+### remove_link
+### set_link_formula
+### set_link_style
+### get_link
+
+## Style Functions
+
+### set_sheet_style
+### set_default_node_style
+### set_default_link_style
+
+## Script Functions
+
+### set_sheet_script
+### set_node_script
