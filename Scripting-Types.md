@@ -1,19 +1,20 @@
-# `Node`
+# Node
 
 ## Properties
 
-### <code>Number id</code>
+
+# Link
+
+## Properties
 
 
+# String
 
-# `Link`
+# Int
 
+# Float
 
+# Array
 
-# `String`
+# Any
 
-
-
-# `Int`
-
-# `Float`
